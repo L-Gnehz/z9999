@@ -24,7 +24,7 @@ title: z9999
  <a class="home-card" href="/RHEL 6.7 编译安装新版 OpenSSH 及独立 OpenSSL 指南">
     <div class="card-icon">📝</div>
     <h3>RHEL 6.7 编译安装新版 OpenSSH 及独立 OpenSSL 指南</h3>
-    <p></p>
+    <p>在 RHEL 6.7 上手动编译新版 OpenSSH，并搭配独立编译的新版 OpenSSL</p>
   </a>
   <!-- 你可以按照上面的格式，继续添加新的卡片 -->
   <!-- 比如：
