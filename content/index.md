@@ -34,7 +34,3 @@ title: z9999
 </div>
 
 ---
-
-### 📌 快速导航
-- [[Red Hat 服务器 Hang 故障分析报告]]
-- [[Red Hat 双网卡任意网段 Ping 通两个 IP 的配置说明]]
