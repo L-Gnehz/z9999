@@ -21,6 +21,11 @@ title: z9999
     <p>详解在双网卡环境下，如何配置路由策略实现任意网段 Ping 通两个 IP。</p>
   </a>
 
+ <a class="home-card" href="/RHEL 6.7 编译安装新版 OpenSSH 及独立 OpenSSL 指南">
+    <div class="card-icon">📝</div>
+    <h3>RHEL 6.7 编译安装新版 OpenSSH 及独立 OpenSSL 指南</h3>
+    <p></p>
+  </a>
   <!-- 你可以按照上面的格式，继续添加新的卡片 -->
   <!-- 比如：
   <a class="home-card" href="/你的笔记名字">

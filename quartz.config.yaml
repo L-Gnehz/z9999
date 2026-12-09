@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: z9999
+  pageTitle: Obsidian Vault
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
