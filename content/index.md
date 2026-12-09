@@ -1,6 +1,5 @@
 ---
 title: z9999
-publish: "true"
 ---
 
 # 👋 欢迎来到我的知识库
